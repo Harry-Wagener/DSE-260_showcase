@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 660" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/>
+    </marker>
+  </defs>
+
+  <!-- card -->
+  <rect x="6" y="6" width="1168" height="648" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- header -->
+  <text x="34" y="46" font-size="21" font-weight="700" fill="#0f172a">EMBER — Agentic architecture for prescribed-burn planning</text>
+  <text x="34" y="70" font-size="13" fill="#64748b">LangGraph ReAct agent · ~two dozen tools · open-weight LLMs · RAG · knowledge graph · MLflow observability</text>
+  <g>
+    <rect x="980" y="28" width="168" height="26" rx="13" fill="#fff7ed" stroke="#fdba74"/>
+    <text x="1064" y="45" font-size="12" font-weight="600" fill="#c2410c" text-anchor="middle">Deployed on AWS (EC2·RDS·EBS)</text>
+  </g>
+
+  <!-- ===================== Stage 1: Client ===================== -->
+  <text x="112" y="148" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Burn planner</text>
+  <circle cx="112" cy="170" r="9" fill="#e2e8f0" stroke="#94a3b8"/>
+  <rect x="32" y="196" width="160" height="150" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="112" y="224" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">React / Vite SPA</text>
+  <text x="112" y="250" font-size="11.5" fill="#475569" text-anchor="middle">chat interface</text>
+  <text x="112" y="270" font-size="11.5" fill="#475569" text-anchor="middle">summary &amp; viz cards</text>
+  <text x="112" y="290" font-size="11.5" fill="#475569" text-anchor="middle">Neo4j graph tab</text>
+  <text x="112" y="318" font-size="11.5" fill="#475569" text-anchor="middle">MLflow dashboard</text>
+
+  <!-- ===================== Stage 2: Backend ===================== -->
+  <rect x="232" y="196" width="150" height="150" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="307" y="224" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">FastAPI</text>
+  <text x="307" y="250" font-size="11.5" fill="#475569" text-anchor="middle">SSE token</text>
+  <text x="307" y="268" font-size="11.5" fill="#475569" text-anchor="middle">streaming</text>
+  <text x="307" y="296" font-size="11.5" fill="#475569" text-anchor="middle">session +</text>
+  <text x="307" y="314" font-size="11.5" fill="#475569" text-anchor="middle">analysis store</text>
+
+  <!-- ===================== Stage 3: Agent ===================== -->
+  <rect x="412" y="150" width="212" height="300" rx="12" fill="#fff7ed" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="518" y="178" font-size="14" font-weight="700" fill="#9a3412" text-anchor="middle">LangGraph ReAct agent</text>
+  <text x="518" y="200" font-size="11.5" fill="#9a3412" text-anchor="middle" font-style="italic">reason → act → observe</text>
+
+  <rect x="430" y="218" width="176" height="92" rx="9" fill="#ffffff" stroke="#fdba74"/>
+  <text x="518" y="240" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">LLM inference</text>
+  <text x="518" y="261" font-size="10.5" fill="#475569" text-anchor="middle">NRP open-weight</text>
+  <text x="518" y="277" font-size="10.5" fill="#475569" text-anchor="middle">gpt-oss · qwen3 · kimi…</text>
+  <text x="518" y="298" font-size="10.5" fill="#475569" text-anchor="middle">or OpenAI (swappable)</text>
+
+  <rect x="430" y="322" width="176" height="44" rx="9" fill="#ffffff" stroke="#fdba74"/>
+  <text x="518" y="340" font-size="10.5" fill="#475569" text-anchor="middle">dynamic per-user</text>
+  <text x="518" y="356" font-size="10.5" fill="#475569" text-anchor="middle">system prompt</text>
+
+  <rect x="430" y="378" width="176" height="44" rx="9" fill="#ffffff" stroke="#fdba74"/>
+  <text x="518" y="396" font-size="10.5" fill="#475569" text-anchor="middle">Pydantic-validated</text>
+  <text x="518" y="412" font-size="10.5" fill="#475569" text-anchor="middle">tool calls</text>
+
+  <!-- ===================== Stage 4: Tools ===================== -->
+  <rect x="648" y="150" width="262" height="300" rx="12" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.5"/>
+  <text x="779" y="174" font-size="13" font-weight="700" fill="#0f766e" text-anchor="middle">Tool layer</text>
+
+  <!-- 7 tool chips, 2 columns -->
+  <g font-size="10.5" fill="#0f172a">
+    <rect x="662" y="188" width="118" height="42" rx="8" fill="#ffffff" stroke="#99f6e4"/>
+    <text x="721" y="206" text-anchor="middle" font-weight="600">BurnPro3D API</text>
+    <text x="721" y="221" text-anchor="middle" fill="#475569" font-size="9.5">units · plans · runs</text>
+
+    <rect x="788" y="188" width="110" height="42" rx="8" fill="#ffffff" stroke="#99f6e4"/>
+    <text x="843" y="206" text-anchor="middle" font-weight="600">Weather</text>
+    <text x="843" y="221" text-anchor="middle" fill="#475569" font-size="9.5">obs · forecast · ERA5</text>
+
+    <rect x="662" y="238" width="118" height="42" rx="8" fill="#ffffff" stroke="#99f6e4"/>
+    <text x="721" y="256" text-anchor="middle" font-weight="600">LANDFIRE</text>
+    <text x="721" y="271" text-anchor="middle" fill="#475569" font-size="9.5">fuel · topo rasters</text>
+
+    <rect x="788" y="238" width="110" height="42" rx="8" fill="#ffffff" stroke="#99f6e4"/>
+    <text x="843" y="256" text-anchor="middle" font-weight="600">Wildfire docs</text>
+    <text x="843" y="271" text-anchor="middle" fill="#475569" font-size="9.5">RAG retrieval</text>
+
+    <rect x="662" y="288" width="118" height="42" rx="8" fill="#ffffff" stroke="#99f6e4"/>
+    <text x="721" y="306" text-anchor="middle" font-weight="600">Neo4j KG</text>
+    <text x="721" y="321" text-anchor="middle" fill="#475569" font-size="9.5">Cypher · subgraphs</text>
+
+    <rect x="788" y="288" width="110" height="42" rx="8" fill="#fff7ed" stroke="#fdba74"/>
+    <text x="843" y="306" text-anchor="middle" font-weight="600">ML recommender</text>
+    <text x="843" y="321" text-anchor="middle" fill="#475569" font-size="9.5">parameter sweep</text>
+
+    <rect x="662" y="338" width="118" height="42" rx="8" fill="#ffffff" stroke="#99f6e4"/>
+    <text x="721" y="356" text-anchor="middle" font-weight="600">Burn-plan parser</text>
+    <text x="721" y="371" text-anchor="middle" fill="#475569" font-size="9.5">.docx → JSON</text>
+  </g>
+  <text x="779" y="402" font-size="10" fill="#0f766e" text-anchor="middle" font-style="italic">each data source wrapped as a swappable tool</text>
+  <text x="779" y="420" font-size="10" fill="#0f766e" text-anchor="middle" font-style="italic">(modular: add / replace without re-architecting)</text>
+
+  <!-- ===================== Stage 5: Data ===================== -->
+  <rect x="934" y="150" width="214" height="300" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="1041" y="174" font-size="13" font-weight="700" fill="#1d4ed8" text-anchor="middle">Data &amp; models</text>
+  <g font-size="11" fill="#1e293b">
+    <circle cx="950" cy="204" r="3" fill="#2563eb"/><text x="960" y="208">BurnPro3D (QUIC-Fire)</text>
+    <text x="960" y="223" font-size="9.5" fill="#64748b">14k runs · ~1,100 ensembles</text>
+    <circle cx="950" cy="248" r="3" fill="#2563eb"/><text x="960" y="252">LANDFIRE 30 m rasters</text>
+    <circle cx="950" cy="278" r="3" fill="#2563eb"/><text x="960" y="282">Synoptic · Weather.gov</text>
+    <text x="960" y="297" font-size="9.5" fill="#64748b">· Open-Meteo ERA5</text>
+    <circle cx="950" cy="322" r="3" fill="#2563eb"/><text x="960" y="326">Wildfire corpus (LlamaIndex)</text>
+    <circle cx="950" cy="352" r="3" fill="#2563eb"/><text x="960" y="356">Neo4j graph DB</text>
+    <circle cx="950" cy="382" r="3" fill="#ea580c"/><text x="960" y="386">Trained classifiers</text>
+    <text x="960" y="401" font-size="9.5" fill="#64748b">threshold logistic · .joblib</text>
+  </g>
+
+  <!-- ===================== flow arrows ===================== -->
+  <g stroke="#64748b" stroke-width="1.6" fill="none">
+    <line x1="112" y1="181" x2="112" y2="194" marker-end="url(#arr)"/>
+    <line x1="192" y1="271" x2="230" y2="271" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <line x1="382" y1="271" x2="410" y2="271" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <line x1="624" y1="300" x2="646" y2="300" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <line x1="910" y1="300" x2="932" y2="300" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- ===================== observability rail ===================== -->
+  <rect x="232" y="492" width="916" height="120" rx="12" fill="#faf5ff" stroke="#c4b5fd" stroke-width="1.5"/>
+  <text x="252" y="518" font-size="13" font-weight="700" fill="#6d28d9">Observability &amp; persistence (cross-cutting)</text>
+
+  <rect x="252" y="532" width="430" height="62" rx="9" fill="#ffffff" stroke="#ddd6fe"/>
+  <text x="467" y="556" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">MLflow</text>
+  <text x="467" y="576" font-size="10.5" fill="#475569" text-anchor="middle">traces · LLM-as-judge eval · tokens · latency · errors</text>
+
+  <rect x="700" y="532" width="430" height="62" rx="9" fill="#ffffff" stroke="#ddd6fe"/>
+  <text x="915" y="556" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">PostgreSQL 16 (RDS) · SQLite fallback</text>
+  <text x="915" y="576" font-size="10.5" fill="#475569" text-anchor="middle">sessions · analyses · history · LANDFIRE cache</text>
+
+  <!-- dashed links into the rail -->
+  <g stroke="#a78bfa" stroke-width="1.4" fill="none" stroke-dasharray="4 4">
+    <line x1="307" y1="346" x2="307" y2="490" marker-end="url(#arrV)"/>
+    <line x1="518" y1="450" x2="518" y2="490" marker-end="url(#arrV)"/>
+  </g>
+</svg>
